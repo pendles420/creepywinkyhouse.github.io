@@ -77,8 +77,6 @@
     /* poem formatting: one line per .line, wrapped lines get a hanging indent */
     .poem .line {
       display: block;
-      padding-left: 2em;
-      text-indent: -2em;
     }
 
     .poem {
@@ -106,12 +104,15 @@
 
     @media (max-width: 600px) {
       .container {
-        max-width: 92%;
+        max-width: 100%;
+        padding: 0 16px;
+        box-sizing: border-box;
       }
 
       .story {
-        font-size: 13.5px;
+        font-size: 13px;
         line-height: 1.75;
+        letter-spacing: 0;
       }
     }
   </style>
